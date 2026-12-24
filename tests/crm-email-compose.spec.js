@@ -221,9 +221,9 @@ test('MAI CRM - Login and Compose Email', async ({ page }) => {
         timeout: 30000
     });
 
-    // console.log(
-    //     'Email successfully verified in Sent section:',
-    //     emailSubject
-    // );
+    console.log(
+        'Email successfully verified in Sent section:',
+        emailSubject
+    );
 
 });
